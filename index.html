@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sanziya Rivaldi - Premium Minimalist Portfolio">
+    <title>Sanziya Rivaldi | Portfolio</title>
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Google Fonts: Plus Jakarta Sans (Headers) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Splash Screen overlay -->
+    <div id="splashScreen" class="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-title">Sanziya Rivaldi</h1>
+            <p class="splash-subtitle">Portfolio 2026</p>
+            <button id="enterBtn" class="btn-enter">Enter Site</button>
+        </div>
+    </div>
+
+    <!-- Hidden HTML5 Audio Element -->
+    <audio id="bgAudio" loop>
+        <source src="assets/audio/One Direction - Walking in the Wind (Audio).mp3" type="audio/mp3">
+        <source src="assets/audio/walking_in_the_wind.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Floating Audio Control Button -->
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle Music">
+        <i class="bi bi-volume-up-fill"></i>
+    </button>
+
+    <!-- Main Container (Dribbble Frame style, now scrollable) -->
+    <div class="portfolio-card">
+        
+        <!-- Header / Navbar -->
+        <header class="navbar-minimal">
+            <!-- Left: Status Badge -->
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                <span class="status-text">Available for New Project</span>
+            </div>
+
+            <!-- Center: Navigation Menu -->
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#work">Work <span class="nav-counter">[40]</span></a></li>
+                    <li><a href="#service">Service <span class="nav-counter">[4]</span></a></li>
+                    <li><a href="#experience">Experience <span class="nav-counter">[9y+]</span></a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right: Let's Talk Button & Theme Toggle -->
+            <div class="navbar-actions">
+                <button id="themeToggle" class="btn-theme-toggle" aria-label="Toggle Theme">
+                    <i class="bi bi-moon"></i>
+                </button>
+                <a href="#contact" class="btn-talk">
+                    Let's Talk <i class="bi bi-arrow-up-right ms-1"></i>
+                </a>
+            </div>
+        </header>
+
+        <div class="main-scroll-wrapper">
+            <!-- Hero Section -->
+            <section class="hero-area">
+                <!-- Center Content: Name & Overlapping Portrait -->
+                <div class="hero-center">
+                    <!-- Large background text (single line horizontal) -->
+                    <h1 class="hero-name">
+                        <span class="name-outline">SANZIYA</span>
+                        <span class="name-solid">RIVALDI</span>
+                    </h1>
+                    
+                    <!-- Portrait Image Container -->
+                    <div class="portrait-container">
+                        <img src="assets/images/profil.png" alt="Sanziya Rivaldi" class="portrait-img">
+                    </div>
+                </div>
+
+                <!-- Bottom Content: Info (Left) & Socials (Right) -->
+                <div class="hero-bottom">
+                    <!-- Left: Role & CTA -->
+                    <div class="bottom-left">
+                        <h2 class="hero-role">Frontend Developer</h2>
+                        <p class="hero-desc">
+                            Crafting clean, responsive, and high-performance user interfaces with interactive experiences.
+                        </p>
+                        <a href="#contact" class="btn-collaborate">
+                            Let's collaborate <i class="bi bi-arrow-up-right ms-1"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Right: Social Media Buttons Stacked Vertically -->
+                    <div class="bottom-right">
+                        <div class="social-stack">
+                            <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-item">
+                                <i class="bi bi-dribbble"></i>
+                                <span>Dribbble</span>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-item">
+                                <i class="bi bi-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-item">
+                                <i class="bi bi-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com" target="_blank" rel="noopener" class="social-item">
+                                <i class="bi bi-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Selected Work Section -->
+            <section id="work" class="selected-work-section">
+                
+                <!-- Header Section with background samar -->
+                <div class="work-header">
+                    <div class="header-title-wrapper">
+                        <span class="title-bg">PORTFOLIO</span>
+                        <h2 class="title-fg">SELECTED WORK</h2>
+                    </div>
+                </div>
+
+                <!-- Filter & View All Row -->
+                <div class="work-filter-row">
+                    <div class="filter-tabs">
+                        <button class="filter-tab active">All</button>
+                        <button class="filter-tab">Real Project</button>
+                        <button class="filter-tab">Exploration</button>
+                    </div>
+                    
+                    <a href="#all" class="btn-view-all">
+                        View All Work <i class="bi bi-arrow-up-right ms-1"></i>
+                    </a>
+                </div>
+
+                <!-- Grid Layout (2 Kolom) -->
+                <div class="work-grid">
+                    
+                    <!-- Project Card 1: BloomCare -->
+                    <div class="project-card-minimal">
+                        <div class="project-img-container">
+                            <img src="assets/images/bloomcare.jpg" alt="BloomCare - Mental Health App Landing Page" class="project-img">
+                            <!-- Hover Overlay with arrow button -->
+                            <div class="project-overlay">
+                                <div class="hover-circle-btn">
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-details">
+                            <h3 class="project-title">BloomCare - Mental Health App Landing Page</h3>
+                            <div class="project-badges">
+                                <span class="badge-tag">Landing Page</span>
+                                <span class="badge-tag">Kumpin Studio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: FragWater -->
+                    <div class="project-card-minimal">
+                        <div class="project-img-container">
+                            <img src="assets/images/fragwater.jpg" alt="FragWater - Luxury Fragrance Landing Page" class="project-img">
+                            <!-- Label "REAL PROJECT" top left of image -->
+                            <span class="image-label">REAL PROJECT</span>
+                            <!-- Hover Overlay with arrow button -->
+                            <div class="project-overlay">
+                                <div class="hover-circle-btn">
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-details">
+                            <h3 class="project-title">FragWater - Luxury Fragrance Landing Page</h3>
+                            <div class="project-badges">
+                                <span class="badge-tag">Landing Page</span>
+                                <span class="badge-tag">Kumpin Studio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Service Section -->
+            <section id="service" class="service-section">
+                
+                <!-- Header Section -->
+                <div class="service-header">
+                    <h2 class="service-title-main">SERVICE</h2>
+                </div>
+
+                <!-- Service List/Accordion -->
+                <div class="service-list">
+                    
+                    <!-- Item 1: UI TO CODE CONVERSION -->
+                    <div class="service-item">
+                        <div class="service-item-left">
+                            <h3 class="service-name">UI TO CODE CONVERSION</h3>
+                            <div class="service-desc">
+                                Converting high-fidelity UI designs (Figma, Adobe XD) into clean, semantic, and pixel-perfect HTML/CSS/JS code.
+                            </div>
+                        </div>
+                        <div class="service-item-right">
+                            <img src="assets/images/service_1.jpg" alt="UI to Code Conversion Mockup" class="service-mockup">
+                            <div class="service-icon-wrapper">
+                                <i class="bi bi-arrow-up-right service-arrow"></i>
+                                <i class="bi bi-x-lg service-close"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: WEB DESIGN & DEV -->
+                    <div class="service-item">
+                        <div class="service-item-left">
+                            <h3 class="service-name">WEB DESIGN & DEV</h3>
+                            <div class="service-desc">
+                                Crafting beautiful, modern, and user-centric websites from concept to production-ready deployment.
+                            </div>
+                        </div>
+                        <div class="service-item-right">
+                            <img src="assets/images/service_2.jpg" alt="Web Design & Dev Mockup" class="service-mockup">
+                            <div class="service-icon-wrapper">
+                                <i class="bi bi-arrow-up-right service-arrow"></i>
+                                <i class="bi bi-x-lg service-close"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: SINGLE PAGE APPLICATIONS -->
+                    <div class="service-item">
+                        <div class="service-item-left">
+                            <h3 class="service-name">SINGLE PAGE APPLICATIONS (SPA)</h3>
+                            <div class="service-desc">
+                                Developing fast, scalable, and dynamic single-page web applications with smooth state transitions.
+                            </div>
+                        </div>
+                        <div class="service-item-right">
+                            <img src="assets/images/service_3.jpg" alt="SPA Mockup" class="service-mockup">
+                            <div class="service-icon-wrapper">
+                                <i class="bi bi-arrow-up-right service-arrow"></i>
+                                <i class="bi bi-x-lg service-close"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: ANIMATIONS & INTERACTION -->
+                    <div class="service-item">
+                        <div class="service-item-left">
+                            <h3 class="service-name">ANIMATIONS & INTERACTION</h3>
+                            <div class="service-desc">
+                                Breathing life into static interfaces with fluid micro-interactions, scroll-driven animations, and interactive elements.
+                            </div>
+                        </div>
+                        <div class="service-item-right">
+                            <img src="assets/images/service_4.jpg" alt="Animations Mockup" class="service-mockup">
+                            <div class="service-icon-wrapper">
+                                <i class="bi bi-arrow-up-right service-arrow"></i>
+                                <i class="bi bi-x-lg service-close"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="experience-section">
+                
+                <!-- Dark Container Card -->
+                <div class="experience-card-dark">
+                    <!-- Header inside card -->
+                    <div class="exp-header">
+                        <div class="exp-title-wrapper">
+                            <span class="exp-title-bg">EXPERIENCE</span>
+                            <h2 class="exp-title-fg">EXPERIENCE</h2>
+                        </div>
+                        <span class="exp-duration">9+ years of experience</span>
+                    </div>
+
+                    <!-- Experience List -->
+                    <div class="exp-list">
+                        
+                        <!-- Item 1: Kumpin Studio -->
+                        <div class="exp-item">
+                            <div class="exp-item-left">
+                                <h4 class="exp-company">Kumpin Studio</h4>
+                                <p class="exp-role">UI/UX & Product Designer</p>
+                            </div>
+                            <div class="exp-item-center">
+                                <!-- Floating mockup on hover -->
+                                <img src="assets/images/bloomcare.jpg" alt="Mockup Kumpin" class="exp-mockup">
+                            </div>
+                            <div class="exp-item-right">
+                                <span class="exp-date">Nov 2025 - Now</span>
+                            </div>
+                        </div>
+
+                        <!-- Item 2: Mikan Team -->
+                        <div class="exp-item">
+                            <div class="exp-item-left">
+                                <h4 class="exp-company">Mikan Team</h4>
+                                <p class="exp-role">Creative Director</p>
+                            </div>
+                            <div class="exp-item-center">
+                                <img src="assets/images/service_2.jpg" alt="Mockup Mikan" class="exp-mockup">
+                            </div>
+                            <div class="exp-item-right">
+                                <span class="exp-date">Aug 2025 - Now</span>
+                            </div>
+                        </div>
+
+                        <!-- Item 3: Microsoft -->
+                        <div class="exp-item">
+                            <div class="exp-item-left">
+                                <h4 class="exp-company">Microsoft</h4>
+                                <p class="exp-role">Interaction Designer</p>
+                            </div>
+                            <div class="exp-item-center">
+                                <img src="assets/images/service_3.jpg" alt="Mockup Microsoft" class="exp-mockup">
+                            </div>
+                            <div class="exp-item-right">
+                                <span class="exp-date">Jan 2022 - Aug 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Item 4: Facebook -->
+                        <div class="exp-item">
+                            <div class="exp-item-left">
+                                <h4 class="exp-company">Facebook</h4>
+                                <p class="exp-role">Visual Designer</p>
+                            </div>
+                            <div class="exp-item-center">
+                                <img src="assets/images/service_4.jpg" alt="Mockup Facebook" class="exp-mockup">
+                            </div>
+                            <div class="exp-item-right">
+                                <span class="exp-date">Mar 2019 - Dec 2021</span>
+                            </div>
+                        </div>
+
+                        <!-- Item 5: Apple -->
+                        <div class="exp-item">
+                            <div class="exp-item-left">
+                                <h4 class="exp-company">Apple</h4>
+                                <p class="exp-role">Experience Designer</p>
+                            </div>
+                            <div class="exp-item-center">
+                                <img src="assets/images/profil.png" alt="Mockup Apple" class="exp-mockup">
+                            </div>
+                            <div class="exp-item-right">
+                                <span class="exp-date">Feb 2017 - Feb 2019</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Footer Section (HAVE A PROJECT IN MIND?) -->
+            <footer id="contact" class="footer-section">
+                <!-- Top: Status Badge -->
+                <div class="status-badge mb-4">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Available for New Project</span>
+                </div>
+
+                <!-- Main Heading -->
+                <h2 class="footer-heading">HAVE A PROJECT IN MIND?</h2>
+
+                <!-- Paragraph Description -->
+                <p class="footer-desc">
+                    Together, we can create something clear and impactful. Let's collaborate to bring our ideas to life in a way that resonates with everyone.
+                </p>
+
+                <!-- CTA Button -->
+                <a href="mailto:rivaldisanziya@gmail.com" class="btn-contact-large">
+                    Contact Me <i class="bi bi-arrow-up-right ms-2"></i>
+                </a>
+
+                <!-- Bottom Bar: Watermark & Socials -->
+                <div class="footer-bottom-bar">
+                    <!-- Left: Profile Badge (Avatar + Name) -->
+                    <div class="footer-profile-badge">
+                        <img src="assets/images/profil.png" alt="Sanziya Rivaldi" class="footer-avatar">
+                        <span>Sanziya Rivaldi</span>
+                    </div>
+
+                    <!-- Right: Social Links -->
+                    <div class="footer-socials">
+                        <a href="https://dribbble.com" target="_blank" rel="noopener" class="footer-social-btn">
+                            <i class="bi bi-dribbble"></i> Dribbble
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-social-btn">
+                            <i class="bi bi-instagram"></i> Instagram
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-social-btn">
+                            <i class="bi bi-linkedin"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="footer-social-btn">
+                            <i class="bi bi-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+    </div>
+
+    <!-- GSAP (GreenSock) Animation Library CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    
+    <!-- Custom JS Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
